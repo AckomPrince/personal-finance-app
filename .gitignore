@@ -1,0 +1,94 @@
+# --- General ---
+.DS_Store
+Thumbs.db
+*.log
+logs/
+*.swp
+*.swo
+*.tmp
+.tmp/
+*.bak
+
+# --- Git ---
+.git-credentials
+.gitconfig.local
+
+# --- Env & secrets ---
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.key
+*.pem
+
+# --- Python / FastAPI backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+site/
+.eggs/
+*.egg-info/
+.dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.pytype/
+.dmypy.json
+.cache/
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Build artifacts
+build/
+dist/
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.iml
+
+# --- Node / Frontend ---
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+# If you prefer to commit lockfiles, remove the above line.
+
+# Vite / CRA
+frontend/dist/
+frontend/build/
+*.tsbuildinfo
+
+# NPM cache
+.npm/
+
+# --- Docker ---
+.docker/
+Dockerfile.*.tmp
+
+# --- Coverage ---
+coverage/
+coverage-*.json
+
+# --- OS / Misc ---
+*.orig
+*.rej
+*.patch
+
+# --- Plaid / keys placeholders ---
+plaid-*.json
+
+# --- Redis / Postgres volumes (if mapped locally) ---
+postgres_data/
+redis_data/
+
